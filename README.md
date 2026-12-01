@@ -5,7 +5,7 @@
  - 🌎 Ipira - <strong>BA</strong>
  - 📖 Estudante de Analise e desenvolvimento de sistemas <strong>4/5</strong>
  - 👨‍💻 Desenvolvedor Front-End | Criando Experiências Digitais.
- - 💬 Entrar em contato: lucasferreiracontatoo@gmail.com ou no <a href="https://www.linkedin.com/in/lucas-almeida-65142329b" target="_blank">LinkedIn.</a>
+ - 💬 Entrar em contato: lucasferreiracontatoo@gmail.com ou no <div> <a href="https://www.linkedin.com/in/lucas-almeida-65142329b">LinkedIn.</a> </>
  
 <br>
   
